@@ -1,0 +1,6 @@
+.DS_Store
+# ビルドの出力（dmg は GitHub のリリースに添付する）
+dist/
+release/
+# アイコン案の比較用
+icons/preview/
